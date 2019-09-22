@@ -16,7 +16,7 @@ GITHUB 위키를 이용해서 "NVIDIA의 Jetson Nano를 이용한 IoT 프로그�
 1-2. NVIDIA Jetson Nano의 사용<br>
 1-3. NVIDIA Jetson Nano 설정하기<br>
 <br><br>
-<h2><a href="https://github.com/valentis/jetson-nano-gpio-example/wiki/2%EC%9E%A5.-NVIDIA-Jetson-Nano%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-GPIO-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D"2장. NVIDIA Jetson Nano를 이용한 GPIO 프로그래밍</a></h2>
+<h2><a href="https://github.com/valentis/jetson-nano-gpio-example/wiki/2%EC%9E%A5.-NVIDIA-Jetson-Nano%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-GPIO-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%B0%8D">2장. NVIDIA Jetson Nano를 이용한 GPIO 프로그래밍</a></h2>
 2-1. NVIDIA Jetson Nano와 GPIO<br>
 2-2. NVIDIA Jetson Nano를 이용한 GPIO 프로그래밍<br>
 2-3. NVIDIA Jetson Nano와 센서의 사용<br>
